@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.abel.pmobpert3302.MainActivity">
+    <TextView
+        android:id="@+id/heading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FORM PENDAFTARAN"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#F8046D"
+        android:layout_marginTop="20dp"
+        />
+
+    <TextView
+        android:id="@+id/nama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nama "
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#F8046D"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <EditText
+        android:id="@+id/inputNama"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan Nama kamu"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:background="@drawable/bg_bulat"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        />
+
+    <TextView
+        android:id="@+id/usn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Username "
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#F8046D"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <EditText
+        android:id="@+id/inputUSN"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan Username kamu"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:background="@drawable/bg_bulat"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        />
+
+    <TextView
+        android:id="@+id/umur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Umur "
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#F8046D"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <EditText
+        android:id="@+id/inputUmur"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan Umur kamu"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:background="@drawable/bg_bulat"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        />
+
+    <TextView
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email "
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#F8046D"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <EditText
+        android:id="@+id/inputEmail"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan Email kamu"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:background="@drawable/bg_bulat"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        />
+
+    <TextView
+        android:id="@+id/jk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jenis Kelammin "
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#F8046D"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <RadioGroup
+        android:id="@+id/radiogrup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp">
+
+        <RadioButton
+            android:id="@+id/rdb1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Laki-laki"
+            android:layout_marginEnd="40dp"
+            android:textColor="#F8046D"
+            android:textStyle="bold"/>
+
+        <RadioButton
+            android:id="@+id/rdb2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:text="Perempuan"
+            android:textColor="#F8046D"
+            android:textStyle="bold"/>
+    </RadioGroup>
+
+
+    <TextView
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Password "
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#F8046D"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <EditText
+        android:id="@+id/pass1"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan Password baru"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:background="@drawable/bg_bulat"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:inputType="textPassword"
+        />
+
+    <TextView
+        android:id="@+id/password2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Password ulang "
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#F8046D"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <EditText
+        android:id="@+id/pass2"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan Ulang Password baru"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:background="@drawable/bg_bulat"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:inputType="textPassword"
+        />
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:text="SUBMIT"
+        android:textAllCaps="true"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:backgroundTint="#F8046D"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center" />
+
+</LinearLayout>
